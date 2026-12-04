@@ -1,0 +1,51 @@
+name: signage_stb_app
+description: Digital Signage STB/TV Flutter application (MVP)
+publish_to: 'none'
+version: 1.0.0+1
+
+# IMPORTANT: This project targets Flutter 3.13.9 (bundles Dart SDK ~3.1.x).
+# All package versions below are pinned to releases known to support that SDK.
+environment:
+  sdk: '>=3.1.0 <4.0.0'
+  flutter: 3.13.9
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+
+  firebase_core: ^2.20.0
+  firebase_auth: ^4.12.0
+  firebase_database: ^10.3.0
+  firebase_storage: ^11.5.0
+  # Networking
+  http: ^1.1.0
+
+  # Local key-value storage for the permanent Device UID
+  shared_preferences: ^2.2.2
+
+  # Local file storage for downloaded images (for offline playback)
+  path_provider: ^2.1.1
+
+  # QR code generation (STB shows the QR, mobile scans it)
+  qr_flutter: ^4.1.0
+
+  # Keeps the TV screen awake during signage playback
+  wakelock_plus: ^1.1.4
+
+  video_player: ^2.8.1
+
+  webview_flutter: ^4.5.0
+  webview_flutter_android: ^3.16.1
+
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/

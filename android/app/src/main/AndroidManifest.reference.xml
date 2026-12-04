@@ -1,0 +1,22 @@
+<!--
+  This is a REFERENCE manifest showing the permissions the STB app needs.
+
+  Setup: after running `flutter create .` inside stb_app/ (see README),
+  Flutter generates the full android/ project. Open the generated
+  android/app/src/main/AndroidManifest.xml and make sure it includes the
+  <uses-permission> lines below, and that android:usesCleartextTraffic
+  is set to "true" on the <application> tag if you plan to test against
+  a plain http:// backend (e.g. http://10.0.2.2:5000) instead of https.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:label="Digital Signage"
+        android:usesCleartextTraffic="true"
+        android:icon="@mipmap/ic_launcher">
+        <!-- Keep the rest of the generated <application> content as-is -->
+    </application>
+</manifest>

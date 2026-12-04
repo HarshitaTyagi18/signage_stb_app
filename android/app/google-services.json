@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "155455757460",
+    "firebase_url": "https://thelocads-d72b4-default-rtdb.firebaseio.com",
+    "project_id": "thelocads-d72b4",
+    "storage_bucket": "thelocads-d72b4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:155455757460:android:e3d7ffe235efe7f85e6881",
+        "android_client_info": {
+          "package_name": "com.example.signage_mobile_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAsoQIy4SwiXwO9PshOrmwcj-BJV6_-HBQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:155455757460:android:a17c39acbdc823415e6881",
+        "android_client_info": {
+          "package_name": "com.example.signage_stb_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAsoQIy4SwiXwO9PshOrmwcj-BJV6_-HBQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
